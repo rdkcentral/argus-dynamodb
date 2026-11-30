@@ -10,8 +10,8 @@ import (
 	"testing"
 
 	"github.com/stretchr/testify/assert"
-	argusdynamodb "github.com/xmidt-org/argus-dynamodb"
-	"github.com/xmidt-org/argus-dynamodb/dynamo"
+	argusdynamodb "github.com/rdkcentral/argus-dynamodb"
+	"github.com/rdkcentral/argus-dynamodb/dynamo"
 	"github.com/xmidt-org/idock"
 )
 
