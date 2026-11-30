@@ -1,4 +1,4 @@
-module github.com/xmidt-org/argus-dynamodb
+module github.com/rdkcentral/argus-dynamodb
 
 go 1.21.3
 

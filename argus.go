@@ -10,7 +10,7 @@ import (
 
 	"github.com/aws/aws-sdk-go/aws"              //nolint:staticcheck // AWS SDK v1 migration is a larger effort
 	"github.com/aws/aws-sdk-go/service/dynamodb" //nolint:staticcheck // AWS SDK v1 migration is a larger effort
-	"github.com/xmidt-org/argus-dynamodb/dynamo"
+	"github.com/rdkcentral/argus-dynamodb/dynamo"
 )
 
 type ArgusDynamodb struct {
