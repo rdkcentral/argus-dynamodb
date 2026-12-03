@@ -9,10 +9,10 @@ import (
 	"os"
 	"testing"
 
-	"github.com/stretchr/testify/assert"
 	argusdynamodb "github.com/rdkcentral/argus-dynamodb"
 	"github.com/rdkcentral/argus-dynamodb/dynamo"
-	"github.com/xmidt-org/idock"
+	"github.com/rdkcentral/idock"
+	"github.com/stretchr/testify/assert"
 )
 
 func TestEnd2End(t *testing.T) {
