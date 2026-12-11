@@ -4,7 +4,7 @@ go 1.21.3
 
 require (
 	github.com/aws/aws-sdk-go v1.55.8
-	github.com/rdkcentral/idock v0.6.27
+	github.com/rdkcentral/idock v0.6.28
 	github.com/stretchr/testify v1.12.1
 )
 
